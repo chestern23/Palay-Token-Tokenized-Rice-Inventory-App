@@ -37,7 +37,7 @@ Track 2 — Financial Inclusion & Everyday Payments
 
 ## Setup & Run
 ```bash
-git clone [your repo url]
+git clone [https://github.com/chestern23/Palay-Token-Tokenized-Rice-Inventory-App.git]
 cd rice-inventory-app
 npm install
 npm run dev
